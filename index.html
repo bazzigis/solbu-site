@@ -52,13 +52,21 @@
       font-size: 15px;
     }
     a:hover { text-decoration: underline; }
+    .links a + a::before {
+      content: "·";
+      color: var(--muted);
+      margin: 0 10px;
+    }
   </style>
 </head>
 <body>
   <main>
     <h1>Solbu</h1>
     <p>Workout-first app locking for iPhone. Build the daily habit of moving before you scroll.</p>
-    <a href="/privacy/">Privacy Policy</a>
+    <nav class="links">
+      <a href="/support/">Support</a>
+      <a href="/privacy/">Privacy Policy</a>
+    </nav>
   </main>
 </body>
 </html>

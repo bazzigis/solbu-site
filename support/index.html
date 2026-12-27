@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Get help with Solbu: app locking, Free Unlocks, Lock Now, Apple Health sync, and subscriptions." />
+  <title>Support — Solbu</title>
+  <style>
+    :root {
+      --bg: #0F0B08;
+      --card: rgba(33, 24, 18, 0.88);
+      --border: rgba(255, 224, 198, 0.22);
+      --divider: rgba(255, 224, 198, 0.14);
+      --text: #FFF6EE;
+      --muted: #C2B0A2;
+      --eyebrow: #B8A496;
+      --accent: #F3BE95;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 50% 0%, rgba(201, 118, 62, 0.12), transparent 45%), var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+      line-height: 1.65;
+      padding: 40px 20px 72px;
+      -webkit-text-size-adjust: 100%;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    header {
+      margin-bottom: 28px;
+    }
+    .eyebrow {
+      color: var(--eyebrow);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    .eyebrow a { color: inherit; }
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 500;
+      font-size: 40px;
+      margin: 0 0 8px;
+      line-height: 1.15;
+    }
+    .lede {
+      color: var(--muted);
+      font-size: 15px;
+      margin: 0;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      font-size: 18px;
+      font-weight: 600;
+      margin: 0 0 10px;
+      color: var(--text);
+    }
+    h3 {
+      font-size: 16px;
+      font-weight: 600;
+      margin: 18px 0 6px;
+      color: var(--text);
+    }
+    h3:first-of-type { margin-top: 4px; }
+    p, li {
+      color: var(--muted);
+      font-size: 15px;
+      margin: 0 0 10px;
+    }
+    p:last-child, ul:last-child, ol:last-child {
+      margin-bottom: 0;
+    }
+    ul, ol {
+      padding-left: 20px;
+      margin: 0 0 10px;
+    }
+    li { margin-bottom: 6px; }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    .contact-email {
+      display: inline-block;
+      margin: 4px 0 12px;
+      padding: 10px 18px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: rgba(243, 190, 149, 0.08);
+      font-size: 16px;
+      font-weight: 600;
+    }
+    footer {
+      text-align: center;
+      color: var(--eyebrow);
+      font-size: 13px;
+      margin-top: 28px;
+    }
+    footer a { margin: 0 8px; }
+    @media (max-width: 420px) {
+      body { padding: 28px 16px 56px; }
+      h1 { font-size: 34px; }
+      section { padding: 20px 18px; border-radius: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="eyebrow"><a href="/">Solbu</a></div>
+      <h1>Support</h1>
+      <p class="lede">Help with Solbu, plus answers to common questions.</p>
+    </header>
+
+    <section id="contact">
+      <h2>Contact us</h2>
+      <p>Questions, bugs, or feedback? Email us and include your iPhone model, iOS version, and the Solbu version (shown in Profile under Help &amp; About).</p>
+      <a class="contact-email" href="mailto:support@solbu.app">support@solbu.app</a>
+      <p>For privacy questions or requests, email <a href="mailto:privacy@solbu.app">privacy@solbu.app</a>.</p>
+    </section>
+
+    <section id="faq">
+      <h2>Common questions</h2>
+
+      <h3>How does app locking work?</h3>
+      <p>Solbu uses Apple's Screen Time to lock the apps you choose on your workout days. Your apps unlock when you complete that day's scheduled workout by its deadline. Solbu checks your workouts with Apple Health, so Health access needs to be turned on. Without Apple Health, only a Free Unlock opens your apps.</p>
+
+      <h3>What is a Free Unlock?</h3>
+      <p>A Free Unlock opens your locked apps without doing the workout. Tap <strong>Free unlocks</strong> on Today to see how many you have left this month and to use one. A Free Unlock isn't a workout, so it ends your streak. Free Unlocks aren't available in Strict Mode.</p>
+
+      <h3>What is Lock Now?</h3>
+      <p>Lock Now is in newer versions of Solbu. On a rest day, or after today's workout is done, it locks your apps right away until you finish a workout you choose. Before today's lock window starts, newer builds can instead start today's unfinished scheduled workout early. Look for Lock Now on Today; on recent builds it's the lock icon in the top-right. Only workouts or steps recorded after you lock count toward an extra Lock Now. If you don't finish an extra Lock Now, it ends on its own at midnight and doesn't affect your streak. Starting today's scheduled lock early follows the usual scheduled workout and streak rules. In normal mode you can also end a lock with a Free Unlock; Free Unlock isn't available in Strict Mode.</p>
+
+      <h3>My workouts or steps aren't syncing from Apple Health</h3>
+      <ul>
+        <li>Check that Solbu has Apple Health access: open the Health app, tap your profile picture, then <strong>Apps</strong> &rsaquo; <strong>Solbu</strong>, and make sure the data Solbu reads is turned on. You can also review this in iOS Settings &rsaquo; Privacy &amp; Security &rsaquo; Health.</li>
+        <li>Open Solbu, or pull down on Today to refresh, so it checks Apple Health again.</li>
+        <li>For step goals, make sure your steps are being recorded in Apple Health (for example, by your iPhone or Apple Watch).</li>
+        <li>With Lock Now, only workouts or steps recorded after you tapped <strong>Lock apps now</strong> count.</li>
+      </ul>
+
+      <h3>How do I manage, cancel, or restore my subscription?</h3>
+      <p>Solbu subscriptions are billed by Apple through the App Store. Solbu never receives or stores your payment card details.</p>
+      <ul>
+        <li><strong>Manage or cancel:</strong> open iOS Settings, tap your name, then <strong>Subscriptions</strong>, and choose Solbu. Cancel at least 24 hours before renewal to avoid the next charge.</li>
+        <li><strong>Restore:</strong> in Solbu, open Profile and tap <strong>Restore Purchases</strong> under Help &amp; About. Use the same Apple Account you subscribed with. If restoring doesn't work, email <a href="mailto:support@solbu.app">support@solbu.app</a>.</li>
+        <li><strong>Refunds:</strong> Apple handles App Store refunds at <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>.</li>
+      </ul>
+    </section>
+
+    <footer>
+      <a href="/">Home</a> &middot; <a href="/privacy/">Privacy Policy</a>
+      <div>&copy; 2026 Solbu. All rights reserved.</div>
+    </footer>
+  </div>
+</body>
+</html>
