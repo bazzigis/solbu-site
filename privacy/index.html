@@ -95,12 +95,38 @@
     <header>
       <div class="eyebrow">Solbu</div>
       <h1>Privacy Policy</h1>
-      <p class="updated">Last updated: December 27, 2026</p>
+      <p class="updated">Effective date: January 12, 2027</p>
+      <p class="updated">What changed: Added details about optional accounts, sign-in services, and account deletion. Your Health and Screen Time data still stay on your device.</p>
     </header>
 
     <section>
       <h2>Overview</h2>
-      <p>Solbu is designed to keep your personal fitness and Screen Time data private and on your device. We do not sell your personal information, run third-party advertising trackers, or upload your Apple Health, location, or Screen Time data to external servers. Solbu has no user accounts, and the app does not collect your data.</p>
+      <p>Solbu is designed to keep your personal fitness and Screen Time data private and on your device. We do not sell your personal information, run third-party advertising trackers, or upload your Apple Health, location, or Screen Time data to external servers. You can use Solbu without an account. If you choose to create an account, we collect basic account information for sign-in, as described below.</p>
+      <p>Solbu is operated by Ian Sheridan, an individual based in Bay Village, Ohio, USA ("Solbu," "we," "us," or "our"). This policy applies to the Solbu iOS app and the solbu.app website. See also our <a href="https://solbu.app/terms">Terms of Service</a>.</p>
+    </section>
+
+    <section>
+      <h2>Optional Accounts</h2>
+      <p>Accounts are optional. You can choose "Not now" and use Solbu without an account. If you do, we'll ask you again after your first verified workout. You must be 13 or older to create an account. Choosing not to create one means we don't create an account or collect account information from you.</p>
+      <p>You can sign in with Apple, sign in with Google, or use an email address and password. Accounts use Firebase Authentication, a service provided by Google. If you sign up with email, Firebase creates your account and sends a verification email as soon as you sign up. You must verify your email address before you can use the account.</p>
+      <p>If you create an account, Firebase Authentication stores:</p>
+      <ul>
+        <li>Your email address. If you use Sign in with Apple and choose Hide My Email, this is the private relay address Apple creates. Apple forwards our account emails to you, and we don't receive your personal email address through that relay.</li>
+        <li>A unique Firebase user ID and your sign-in method (Apple, Google, or email). If you use Apple or Google, Firebase also stores the account identifier provided by that service.</li>
+        <li>Your display name, only if Apple or Google supplies one.</li>
+        <li>Whether your email is verified, when the account was created, and when you last signed in.</li>
+      </ul>
+      <p>If you sign in with Google, Google's basic profile can include a link to your profile photo, which Firebase can store with your account. Solbu does not use that link. If you sign up with email, Firebase receives your password to authenticate you and stores a password hash. For Apple and Google sign-in, Apple or Google handles your password, and we don't receive it.</p>
+      <p>We use account information to create your account, sign you in, send verification and password-reset emails, secure your account, respond to support and privacy requests, and delete your account when you ask. Your iPhone keeps your sign-in session in the Keychain so you stay signed in. Solbu also stores a support code and your email-updates preference on your iPhone. You can choose to include your support code when you contact us.</p>
+      <p>Creating an account does not upload or sync your workout plan, history, or lock data to our servers. Your plan and progress stay on your device.</p>
+      <p>After you create an account, you may be asked whether you want emails about new features and tips. This choice is off unless you turn it on, and Solbu saves it on your device. You can change it at any time in Profile → Account.</p>
+    </section>
+
+    <section>
+      <h2>Sign-In Security and Technical Data</h2>
+      <p>When Solbu opens, it starts Firebase to check whether you are already signed in. Firebase Authentication uses IP addresses and information about the app and device to help secure sign-up and sign-in and prevent abuse. With sign-in requests, Firebase also receives the device type, operating system, app identifier, and software platform to understand which platforms and versions use Firebase. Firebase says this platform information is not linked to a user or device identifier.</p>
+      <p>If you sign in with Google, Google records your user identifier with your sign-in authorization and receives the Google Sign-In software version and app environment. Google may use your IP address to estimate the general location of your device to prevent fraud. This does not use your iPhone's GPS or your workout location. Solbu does not collect your phone number.</p>
+      <p>Solbu does not use Firebase Analytics and does not include a crash-reporting service. We do not use your data to track you across other companies' apps and websites.</p>
     </section>
 
     <section>
@@ -142,7 +168,7 @@
 
     <section>
       <h2>Subscriptions &amp; Purchases</h2>
-      <p>In-app subscriptions (Solbu Pro) are processed directly by Apple through the App Store. Solbu does not receive or store your payment card details.</p>
+      <p>In-app subscriptions (Solbu Pro) are processed directly by Apple through the App Store and StoreKit. Solbu does not receive or store your payment card details. Solbu does not store your purchase history in your Firebase account.</p>
     </section>
 
     <section>
@@ -153,14 +179,63 @@
     <section>
       <h2>Support Emails</h2>
       <p>If you email us for support or about privacy, we receive your email address, your message, and anything you include, such as your app and iOS versions. We use this information only to respond to you. Support emails are optional and are sent from your own email app.</p>
+      <p>Emails sent to support@solbu.app and privacy@solbu.app are forwarded to a separate Solbu support mailbox hosted by Google Gmail. Our domain and email-forwarding provider is Namecheap.</p>
+    </section>
+
+    <section>
+      <h2>Sharing and Service Providers</h2>
+      <p>We share information with the service providers that help us run Solbu:</p>
+      <ul>
+        <li><strong>Google:</strong> provides Firebase Authentication and Google sign-in, and hosts our support mailbox. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
+        <li><strong>Apple:</strong> provides Sign in with Apple, private email relay, and App Store purchases. See the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</li>
+        <li><strong>GitHub:</strong> hosts solbu.app. When you visit the website, GitHub Pages logs and stores your IP address for security purposes. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</li>
+        <li><strong>Namecheap:</strong> provides our domain and email forwarding.</li>
+      </ul>
+      <p>When you sign in with Apple or Google, that provider also handles information under its own privacy policy. We do not sell your personal information or share it for advertising.</p>
+    </section>
+
+    <section>
+      <h2>Security and Where Data Is Processed</h2>
+      <p>Firebase encrypts data sent to and from its services using HTTPS and encrypts Firebase Authentication data at rest. Firebase Authentication processes account data in the United States. If you are outside the United States and create an account, your account information is transferred to and processed in the United States.</p>
+    </section>
+
+    <section>
+      <h2>Deleting Your Account and Retention</h2>
+      <p>We keep your account information in Firebase Authentication until your account is deleted. This includes an email account that was created but never verified. Firebase keeps logged IP addresses for a few weeks.</p>
+      <p>You can delete your account in the app under Profile → Account → Delete account. You may be asked to sign in again to confirm. If today's apps are locked, or are scheduled to lock later today because today's workout isn't done, deletion waits until your workout is done or the day ends. If Solbu is closed or offline when deletion should happen, it finishes the next time you open the app while online, after you sign in again if required. You can cancel a scheduled deletion while your sign-in account still exists.</p>
+      <p>If you signed in with Apple, Solbu revokes the Apple sign-in token when you confirm deletion. If you later cancel a scheduled deletion, your account remains, but that Apple authorization stays revoked. When deletion completes, we delete your sign-in account and associated account data from Firebase Authentication, erase your local plan, workout history, custom routines, and lock data from Solbu, delete the Keychain copy that restores your plan after reinstalling, and clear Solbu's app locks and lock schedules. Firebase removes deleted authentication information from its live and backup systems within 180 days.</p>
+      <p>Deleting your account does not delete workouts or routes saved in Apple Health; you can manage those in Apple Health. It also does not delete your Apple Account or Google Account. If you want to remove Solbu's access to your Google Account, you can do so in your Google Account settings. Deleting your account doesn't cancel your Pro subscription; cancel it separately through Apple before deleting your account or the app.</p>
+      <p>If you haven't verified an email account, you can choose Cancel sign-up on the verification screen. This deletes that unverified account from Firebase Authentication and leaves your plan and locks on your iPhone. If you choose to use a different email instead, the earlier unverified account remains until it is deleted.</p>
+      <p>Signing out keeps your local plan, workout history, and locks on your device. Deleting the app ends its locks, but the Keychain copy used to restore your plan can remain on your iPhone, and deleting the app does not delete your Firebase account. Delete your account first if you want to erase both.</p>
+      <p>If you can't delete your account in the app, including an unverified account, email <a href="mailto:privacy@solbu.app">privacy@solbu.app</a> from the email address associated with your account. Deleting your account does not automatically delete emails you sent to our support or privacy addresses; you can ask us to delete those emails separately.</p>
+    </section>
+
+    <section>
+      <h2>Your Privacy Choices and Requests</h2>
+      <p>You can request access to, correction of, or deletion of the account information we hold about you by emailing <a href="mailto:privacy@solbu.app">privacy@solbu.app</a>. We may ask you to verify your identity before completing a request. Data stored only on your device can be managed on that device, and you can change Health, location, motion, microphone, and notification permissions in the iOS Settings app. You may have additional privacy rights under the laws where you live.</p>
+    </section>
+
+    <section>
+      <h2>Children's Privacy</h2>
+      <p>Solbu is for users 9 and older. Users under 18 need permission from a parent or guardian. You must be 13 or older to create an account with Apple, Google, or email. Users under 13 may use Solbu without an account.</p>
+      <p>If you are a parent or guardian and believe a child under 13 has created a Solbu account, contact us at <a href="mailto:privacy@solbu.app">privacy@solbu.app</a>. We will delete the account.</p>
+    </section>
+
+    <section>
+      <h2>Governing Law</h2>
+      <p>This Privacy Policy is governed by the laws of the State of Ohio, USA, without regard to its conflict-of-laws rules. This does not take away any consumer protections that apply to you and cannot be waived under the law.</p>
     </section>
 
     <section>
       <h2>Changes &amp; Contact</h2>
-      <p>If we introduce optional cloud accounts or sync in a future release, we will update this Privacy Policy before enabling those features. Questions or privacy requests can be sent to <a href="mailto:privacy@solbu.app">privacy@solbu.app</a>.</p>
+      <p>We may update this Privacy Policy. We will post the updated version at <a href="https://solbu.app/privacy/">https://solbu.app/privacy/</a> and change the effective date. For material changes, we will give you notice in the app or by email at least 14 days before they take effect. If we introduce cloud sync or other features that collect additional data, we will update this Privacy Policy before enabling those features.</p>
+      <p>Questions or privacy requests can be sent to:</p>
+      <p><strong>Operator:</strong> Ian Sheridan<br />
+      <strong>Address:</strong> 27863 Aberdeen Rd., Bay Village, OH 44140, USA<br />
+      <strong>Email:</strong> <a href="mailto:privacy@solbu.app">privacy@solbu.app</a> or <a href="mailto:support@solbu.app">support@solbu.app</a></p>
     </section>
 
-    <footer>&copy; 2026 Solbu. All rights reserved.</footer>
+    <footer>&copy; 2027 Solbu. All rights reserved.</footer>
   </div>
 </body>
 </html>
